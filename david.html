@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewpoint " content="width=device-width, initial-scale= 1">
+        <link href="https://fonts.googleapiscom/css2?family=Bricolage+Grotesque:wght@400;600&display=swap" rel="stylesheet">
+        <style>
+            :root{--bg:#f3f6f8; --ink:#14263d; --muted:#4d6077; --accent:#ffbf3c; --line: #cbd6df; --panel: #fff; color-scheme: light }
+            @media(prefers-color-scheme:dark){:root{--bg:#0f1c2e; --ink:#eaf1f7; --muted: #a9bbce; --line:#2d415a; --panel: #172940; color-scheme: dark}}
+            *{box-sizing:border-box; margin:0; padding: 0;}
+        
+            html{ scroll-behavior:smooth; scroll-padding-top: 4rem}
+            body{background: var(--bg); color: var(--ink); font: 400 1.05rem/1.65 figtree,system-ui,sans-serif}
+            h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,san-serif; line-height: 1.1}
+            a{color:inherit}
+            a:focus-visible,summary:focus-visible{outline: 3px solid var(--accent); outline-offset:3px}
+            .wrap{max-width:62rem; margin: auto; padding:0 1.25rem}
+            nav{position:sticky; top:0; background: var(--bg); border-bottom:1px solid var(--line); z-index:2}
+            nav .wrap{ display:flex; gap:1.25rem; flex-wrap:wrap; padding-block: .75rem}
+            nav a{text-decoration: none; font-weight: 600}
+            header{padding:5rem 0 4rem}
+            h1{font-size:clamp(3rem, 12vw,7rem); font-weight:800; letter-spacing: -.03em}
+            header p{ font-size:13rem; max-width:34rem; margin:1.25rem 0 2rem; color:var(--muted)}
+            .btn{display:inline-block; background:var(--accent); color:#14263d; padding:.8rem 1.4rem; border-radius:.4rem; font-weight:600; text-decoration:none}
+            section{padding:35rem 0; border-top:1px solid var(--line)}
+            h2{font-size:22rem; margin-bottom:1.5rem}
+            .text{max-width:40rem}
+            .grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(15rem,1fr)); gap:2rem}
+            .grid ul{list-style:none; margin-top:.75rem}
+            .grid li{padding:.5rem 0; border-bottom:1px solid var(--line)}
+            .timeline{list-style:none; border-left:4px solid var(--accent); padding-left:1.5rem}
+            .timeline li{margin-bottom:2rem}
+            .timeline span{color:var(--muted)}
+            details{background:var(--panel); border:1px solid var(--line); border-radius:.5rem; padding:1rem 1.25re; margin-bottom:.75rem}
+            summary{cursor:pointer; font-weight:600}
+            footer{padding:2rem 0; color: var(--muted)}
+
+        </style>
+    </head>
+    <body>
+        <nav aria-label="Main">
+            <div class="wrap">
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#education">Education</a>
+                <a href="#ambitions">Ambitions</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </nav>
+
+        <main class="wrap">
+
+            <header>
+
+                <h1> David Omondi Juma </h1>
+                <p> I'm a Software Engineering Student who enjoys programming and wants to be an accomplished mobile and web application Developer. </p>
+                <a class="btn" href="#contact" > Get in touch with Me</a>
+            </header>
+
+            <section id="about"> 
+
+                <h2> About Me </h2>
+                <p class="text" > I am From <strog>Nairobi, Kenya </strog>. My intrest are in mobile and web Programming <br>
+                My intest </p>
+            </section>
+
+            <section id="skills">
+
+                <h2>Skills </h2>
+                <div class="grid">
+                    <div>
+                        <h3> Technical</h3>
+                        <ul>
+                            <li> HTML , JAVA, Javascript  ,CSS ,Python</li>
+                            <li> Database analysis and Administration</li>
+                        </ul>
+                    </div>
+
+                    <div>
+
+                        <h3> Professional </h3>
+
+                        <ul>
+                            <li> Communication </li>
+                            <li> Teamwork and Leadership </li>
+                            <li>Problem Solving </li>
+                        </ul>
+                    </div>
+
+                    <div>
+
+                        <h3> Languages </h3>
+
+                        <ul>
+
+                            <li> English </li>
+                            <li> Swahili </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <section id="education">
+                    <h2> Education </h2>
+
+                    <ol class="timeline">
+
+                        <li> 
+                            <h3>Bachelor of Science in Software Engineering</h3> <span> Kirinyaga University of science and Technology , from 2024 September to Present </span>
+                            <p>Key course: Web development, Artificial Inteligence ,Mobile application development, Object Oriented Programming and System programming. achievement</p>
+                        </li>
+
+                        <li>
+                            <h3>[High School] : </h3><span> Friends School Mbale High, 2019 - 2023 </span>
+                            <p>Physics, chemistry, Rugby and handball clubs</p>
+                        </li>
+
+                    </ol>
+                </section>
+
+                <section id="ambitions">
+
+                    <h2>Ambitions</h2>
+                    <details open>
+                        <summary> Within one  year </summary>
+                        <p> Complete course on object oriented programming  using Java and gain experience through Industrial Attachment </p>
+                    </details>
+                    
+                    <details>
+
+                        <summary> Within 5 years  </summary>
+                        <p>Become a skilled Java Developer and develop a emploee management progran that meets user requirements </p>
+                    </details>
+
+                    <details>
+                        
+                        <summary>Long Term Goal</summary>
+                        <p> Start a Java and Cyber security firm for supporting small to large businesses </p>
+                    </details>
+                </section>
+
+                <section>
+
+                    <h2> Contact </h2>
+                    <p class="text"> I am open to internships, collaborations and coversations </p>
+                    <p>
+                        <a href="mailto: davidjex067@gmail.com"> davidjex067@gmail.com</a><br>
+                        <a href="https://www.linkedin.com/in/david-juma-534abb390?utm_source=share_via&utm_content=profile&utm_medium=member_android"> LinkedIn </a><br>
+                        <a href="https://github.com/DavidJuma254"> GitHub</a>
+                    </p>
+                </section>
+
+            </section>
+        </main>
+
+        
+
+    </body>
+</html>
